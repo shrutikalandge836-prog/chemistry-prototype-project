@@ -1,0 +1,139 @@
+body { 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-image: url("images/back chem.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Header */
+header {
+    background-color: rgba(10, 116, 218, 0.85);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 26px;
+}
+
+/* Navigation */
+nav {
+    background-color: rgba(0, 0, 0, 0.75);
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 12px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(0, 255, 68);
+}
+
+/* UPDATED SECTIONS */
+section {
+    margin: 30px;
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 19px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Background only for these sections */
+#home,
+#chemicals,
+#procedure,
+#process {
+    background-image: url("images/chem 4.jpeg");
+    color: white;
+}
+
+/* Dark overlay for readability */
+#home::before,
+#chemicals::before,
+#procedure::before,
+#process::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    border-radius: 15px;
+}
+
+#home > *,
+#chemicals > *,
+#procedure > *,
+#process > * {
+    position: relative;
+}
+
+/* Headings */
+h2 {
+    color: #00d9ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Photo Gallery */
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.photo-gallery img {
+    width: 260px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: transform 0.3s;
+}
+
+.photo-gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Process Flow Diagram Image */
+.process-img {
+    display: block;
+    margin: 30px auto;
+    width: 60%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+
+/* Videos */
+.video-box {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+video {
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Footer */
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
